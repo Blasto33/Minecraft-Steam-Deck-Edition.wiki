@@ -4,9 +4,9 @@ To install the Minecraft: Steam Deck Edition, we will need a specific launcher (
 
 `Prism Launcher` is an *open-source 3rd-party* Minecraft launcher including a lot of features like the possibility to have multiple instances or to manage mods easily for example.
 
-First, we'll need to get on the *Desktop Mode* to install everything. When in 🕹 *Gaming Mode* (the default mode, with Steam in Big Picture), hold down the power button, then select the 🔄 "Switch to Desktop" option.
+First, we'll need to get on the *Desktop Mode* to install everything. When in 🎮 *Gaming Mode* (the default mode, with Steam in Big Picture), hold down the power button, then select the 🔄 "Switch to Desktop" option.
 
-Look for the "Discover" app, which is the Linux App Store. Once the app is open, press the search bar and press the `Steam` and `X` button to bring up the virtual keyboard. Type `Prism Launcher`, it should be the only result available. Now select the "Install" button.
+Look for the 👜 "Discover" app, which is the Linux App Store. Once the app is open, press the search bar and press the `Steam` and `X` button to bring up the virtual keyboard. Type `Prism Launcher`, it should be the only result available. Now select the "Install" button.
 
 Wait for the app to install.
 
@@ -16,4 +16,4 @@ Now, you might not want to 🔄 switch to *Desktop Mode* every time you want to 
 
 Congratulations, Prism Launcher is now installed and launchable through the Steam Deck as intended! 🥳
 
-## Install Minecraft: Steam Deck Edition
+## 📟 Install Minecraft: Steam Deck Edition
