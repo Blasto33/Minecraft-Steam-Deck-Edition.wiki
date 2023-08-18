@@ -14,8 +14,11 @@ Once it's done, start the Prism Launcher. Select the language you prefer (Englis
 
 Now, you might not want to 🔄 switch to *Desktop Mode* every time you want to play the modpack. So right-click the icon and select `Add to Steam`. Check if it worked. If it didn't, 🔄 switch back to the *Desktop Mode*, open Steam and `Add a non-Steam game`, select Prism Launcher.
 
-**Please ensure you're connected to Internet the first time you start the modpack, otherwise the game might crash because of online checks! The next launches can be performed offline if you wish so.**
-
 Congratulations, Prism Launcher is now installed and launchable through the Steam Deck as intended! 🥳
 
 ## 📟 Install Minecraft: Steam Deck Edition
+
+Now that the Prism Launcher is installed, you need to create an instance. An instance is a Minecraft install and each one contains its own mods, saves and resourcepacks. You can freely do whatever you want without impacting the other instances.
+
+Click on `Add an instance` in the upper-left corner of the launcher. On the left, you'll see a `Modrinth` button, click it. In `Search and filter`, type "steam deck" thanks to a keyboard (to bring the virtual keyboard, press `Steam` and the `X` buttons).
+Select 
