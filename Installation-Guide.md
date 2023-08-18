@@ -21,4 +21,6 @@ Congratulations, Prism Launcher is now installed and launchable through the Stea
 Now that the Prism Launcher is installed, you need to create an instance. An instance is a Minecraft install and each one contains its own mods, saves and resourcepacks. You can freely do whatever you want without impacting the other instances.
 
 Click on `Add an instance` in the upper-left corner of the launcher. On the left, you'll see a `Modrinth` button, click it. In `Search and filter`, type "steam deck" thanks to a keyboard (to bring the virtual keyboard, press `Steam` and the `X` buttons).
-Select 
+Select `Minecraft: Steam Deck Edition` then choose the version you want in the lower-right corner (Always choose the latest version for the Minecraft version you want for the best experience).
+
+Wait a minute or two, the modpack is now installed! If you wish to go further, like adding the modpack to Steam, please follow the [Post-install](https://github.com/Blasto33/Minecraft-Steam-Deck-Edition/wiki/Post-Install) section.
