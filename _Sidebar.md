@@ -1,2 +1,3 @@
 For English speakers: 
-Pour les utilisateurs Français : 
+<br />
+🇫🇷 Pour les utilisateurs Français : 
