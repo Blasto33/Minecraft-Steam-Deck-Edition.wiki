@@ -4,7 +4,7 @@ Welcome to the Minecraft: Steam Deck Edition wiki!
 
 Minecraft: Steam Deck Edition has been made to be played solely on the Steam Deck with a very smooth out-of-the-box experience. The goal is to give Minecraft a unique experience on this platform.
 
-To start installing the pack, please follow the [Installation guide](https://github.com/Blasto33/Minecraft-Steam-Deck-Edition/wiki/Installation-Guide).
+To start installing the pack, please follow the [Installation guide](https://github.com/Blasto33/Minecraft-Steam-Deck-Edition/wiki/%F0%9F%87%AC%F0%9F%87%A7---%F0%9F%87%BA%F0%9F%87%B2-Installation-Guide).
 
 # 🇫🇷
 Bienvenue sur le wiki de Minecraft: Steam Deck Edition !
