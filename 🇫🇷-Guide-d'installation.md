@@ -24,8 +24,3 @@ Cliquez sur `Ajouter une instance` ou `Add an instance` dans le coin supérieur 
 Sélectionnez `Minecraft: Steam Deck Edition` puis choisissez la version que vous souhaitez dans le coin inférieur droit (choisissez toujours la dernière version disponible pour la version majeure de Minecraft que vous souhaitez pour avoir la meilleure expérience possible).
 
 Attendez une minute ou deux, le modpack est désormais installé ! Si vous souhaitez aller plus loin, comme ajouter le modpack directement dans Steam, suivez la [section de post-installation](https://github.com/Blasto33/Minecraft-Steam-Deck-Edition/wiki/%F0%9F%87%AB%F0%9F%87%B7--Post%E2%80%90installation)
-
-
-
-
-Wait a minute or two, the modpack is now installed! If you wish to go further, like adding the modpack to Steam, please follow the [Post-install](https://github.com/Blasto33/Minecraft-Steam-Deck-Edition/wiki/%F0%9F%87%AC%F0%9F%87%A7-%F0%9F%87%BA%F0%9F%87%B2-Post-Install) section.
