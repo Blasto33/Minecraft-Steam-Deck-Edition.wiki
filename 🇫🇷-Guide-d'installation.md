@@ -10,7 +10,7 @@ Cherchez l'app 👜 "Découvrir" ou "Discover" selon votre langue, ce qui corres
 
 Attendez que l'application s'installe.
 
-Une fois cette étape terminée, démarrez le Prism Launcher. Sélectionnez la langue que vous préférez (Je vous recommande l'Anglais pour avoir une certaine homogénéité mais vous pouvez choisir le Français si vous le souhaitez). Le launcher devrait vous demander combien de RAM vous souhaitez allouer, **indiquez dans la case correspondant au maximum `6144`**, ce qui équivaut `6 Go`. Vous n'aurez pas besoin d'autant de RAM pour jouer à Minecraft: Steam Deck Edition mais cela servira si vous souhaitez jouer à de plus gros modpacks plus tard (Nous avons une longueur d'avance ici !).
+Une fois cette étape terminée, démarrez le Prism Launcher. Sélectionnez la langue que vous préférez (Je vous recommande l'Anglais pour avoir une certaine homogénéité mais vous pouvez choisir le Français si vous le souhaitez). Le launcher devrait vous demander combien de RAM vous souhaitez allouer, **indiquez dans la case correspondant au maximum `6144 MB`**, ce qui équivaut `6 Go`. Vous n'aurez pas besoin d'autant de RAM pour jouer à Minecraft: Steam Deck Edition mais cela servira si vous souhaitez jouer à de plus gros modpacks plus tard (Nous avons une longueur d'avance ici !).
 
 Maintenant, vous ne souhaitez probablement pas 🔄 basculer sur le *mode Bureau* à chaque fois que vous souhaitez jouer au modpack. Effectuez un clic-droit sur l'icône et sélectionnez `Ajouter à Steam` ou `Add to Steam`. Vérifiez que le launcher soit bien disponible sur Steam. Sinon, 🔄 rebasculez sur le *mode Bureau*, ouvrez Steam puis cliquez sur `Ajouter un jeu non-Steam` ou `Add a non-Steam game`, puis trouvez le Prism Launcher.
 
