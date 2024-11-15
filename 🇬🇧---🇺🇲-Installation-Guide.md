@@ -10,7 +10,7 @@ Look for the 👜 "Discover" app, which is the Linux App Store. Once the app is 
 
 Wait for the app to install.
 
-Once it's done, start the Prism Launcher. Select the language you prefer (English is still recommended, whatever your main language is). When you're asked how much RAM you want to allocate, **set the maximum RAM to `6144 MB`**, which is equivalent to `6 GB`. You won't be need as much to play Minecraft: Steam Deck Edition but it will be helpful if you wish to play huge modpacks later (we're thinking two steps ahead here!). 
+Once it's done, start the Prism Launcher. Select the language you prefer (English is still recommended, whatever your main language is). When you're asked how much RAM you want to allocate, **set the maximum RAM to `6144 MB`**, which is equivalent to `6 GB`. You won't be needing as much to play Minecraft: Steam Deck Edition but it will be helpful if you wish to play huge modpacks later (we're thinking two steps ahead here!). 
 
 Now, you might not want to 🔄 switch to *Desktop Mode* every time you want to play the modpack. So right-click the icon and select `Add to Steam`. Check if it worked. If it didn't, 🔄 switch back to the *Desktop Mode*, open Steam and `Add a non-Steam game`, select Prism Launcher.
 
